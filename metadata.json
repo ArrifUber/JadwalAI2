@@ -1,0 +1,6 @@
+{
+  "name": "CatatJadwal AI",
+  "description": "Ekstrak jadwal acara dari teks maupun gambar poster menggunakan Gemini AI dan simpan langsung ke Google Calendar atau file .ics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
